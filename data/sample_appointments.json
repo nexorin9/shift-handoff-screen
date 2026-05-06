@@ -1,0 +1,38 @@
+[
+  {
+    "exam_order_id": "appt-001",
+    "patient_id": "patient-001",
+    "patient_name": "张三",
+    "bed_number": "3-15",
+    "department": "内科",
+    "exam_type": "CT增强扫描",
+    "exam_time": "2026-05-06T10:30:00",
+    "exam_location": "CT室（2号楼3层）",
+    "status": "pending",
+    "booked_at": "2026-05-05T14:00:00"
+  },
+  {
+    "exam_order_id": "appt-002",
+    "patient_id": "patient-002",
+    "patient_name": "李四",
+    "bed_number": "5-8",
+    "department": "内科",
+    "exam_type": "腹部彩超",
+    "exam_time": "2026-05-06T10:00:00",
+    "exam_location": "彩超室（1号楼2层）",
+    "status": "confirmed",
+    "booked_at": "2026-05-05T15:00:00"
+  },
+  {
+    "exam_order_id": "appt-003",
+    "patient_id": "patient-003",
+    "patient_name": "王五",
+    "bed_number": "2-22",
+    "department": "内科",
+    "exam_type": "X线胸片",
+    "exam_time": "2026-05-06T14:00:00",
+    "exam_location": "放射科（1号楼1层）",
+    "status": "pending",
+    "booked_at": "2026-05-05T16:00:00"
+  }
+]

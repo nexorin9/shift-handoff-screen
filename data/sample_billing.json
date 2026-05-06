@@ -1,0 +1,26 @@
+[
+  {
+    "bill_id": "bill-001",
+    "patient_id": "patient-001",
+    "patient_name": "张三",
+    "bed_number": "3-15",
+    "department": "内科",
+    "amount": 680.50,
+    "bill_type": "检查费",
+    "status": "unpaid",
+    "created_at": "2026-05-04T10:00:00",
+    "description": "CT增强扫描费用"
+  },
+  {
+    "bill_id": "bill-002",
+    "patient_id": "patient-003",
+    "patient_name": "王五",
+    "bed_number": "2-22",
+    "department": "内科",
+    "amount": 1200.00,
+    "bill_type": "材料费",
+    "status": "unpaid",
+    "created_at": "2026-05-05T14:30:00",
+    "description": "介入手术材料费"
+  }
+]

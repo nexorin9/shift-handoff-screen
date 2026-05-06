@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>护士站交班大屏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1 id="dept-name">内科</h1>
+      <span id="shift-type" class="badge">白班</span>
+    </div>
+    <div class="header-center">
+      <span id="current-time"></span>
+    </div>
+    <div class="header-right">
+      <button id="btn-refresh" class="btn btn-refresh" title="刷新数据">🔄 刷新</button>
+      <button id="btn-mute" class="btn btn-mute" title="切换静音模式">🔊 声音</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="column" id="orders-column">
+      <div class="column-header">
+        <span class="column-icon">💊</span>
+        <h2>医嘱提醒</h2>
+        <span class="column-count" id="orders-count">0</span>
+      </div>
+      <div class="card-list" id="orders-list">
+        <!-- Orders cards will be inserted here -->
+      </div>
+    </section>
+
+    <section class="column" id="appointments-column">
+      <div class="column-header">
+        <span class="column-icon">🔬</span>
+        <h2>检查预约</h2>
+        <span class="column-count" id="appointments-count">0</span>
+      </div>
+      <div class="card-list" id="appointments-list">
+        <!-- Appointment cards will be inserted here -->
+      </div>
+    </section>
+
+    <section class="column" id="billing-column">
+      <div class="column-header">
+        <span class="column-icon">💰</span>
+        <h2>欠费提醒</h2>
+        <span class="column-count" id="billing-count">0</span>
+      </div>
+      <div class="card-list" id="billing-list">
+        <!-- Billing cards will be inserted here -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="stats">
+      <span>总计: <strong id="total-count">0</strong> 条</span>
+      <span>高优先级: <strong id="high-priority-count">0</strong> 条</span>
+    </div>
+    <div class="last-refresh">
+      最后刷新: <span id="last-refresh-time">--</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "his_order_id": "order-001",
+    "patient_id": "patient-001",
+    "patient_name": "张三",
+    "bed_number": "3-15",
+    "department": "内科",
+    "order_type": "药品",
+    "order_text": "注射用头孢曲松 1g ivgtt q12h",
+    "order_status": "active",
+    "ordered_at": "2026-05-06T08:00:00",
+    "ordered_by": "李医生"
+  },
+  {
+    "his_order_id": "order-002",
+    "patient_id": "patient-002",
+    "patient_name": "李四",
+    "bed_number": "5-8",
+    "department": "内科",
+    "order_type": "检查",
+    "order_text": "腹部彩超（预约今日10:00）",
+    "order_status": "active",
+    "ordered_at": "2026-05-06T07:30:00",
+    "ordered_by": "王医生"
+  },
+  {
+    "his_order_id": "order-003",
+    "patient_id": "patient-003",
+    "patient_name": "王五",
+    "bed_number": "2-22",
+    "department": "内科",
+    "order_type": "护理",
+    "order_text": "测血糖 qid（8:00/12:00/18:00/22:00）",
+    "order_status": "active",
+    "ordered_at": "2026-05-06T06:00:00",
+    "ordered_by": "赵护士"
+  },
+  {
+    "his_order_id": "order-004",
+    "patient_id": "patient-001",
+    "patient_name": "张三",
+    "bed_number": "3-15",
+    "department": "内科",
+    "order_type": "药品",
+    "order_text": "氯化钠注射液 100ml ivgtt",
+    "order_status": "active",
+    "ordered_at": "2026-05-06T09:00:00",
+    "ordered_by": "李医生"
+  },
+  {
+    "his_order_id": "order-005",
+    "patient_id": "patient-002",
+    "patient_name": "李四",
+    "bed_number": "5-8",
+    "department": "内科",
+    "order_type": "检查",
+    "order_text": "心电图（立即执行）",
+    "order_status": "active",
+    "ordered_at": "2026-05-06T09:30:00",
+    "ordered_by": "王医生"
+  }
+]

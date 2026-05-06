@@ -1,0 +1,29 @@
+{
+  "name": "shift-handoff-screen",
+  "version": "1.0.0",
+  "description": "护士站交班大屏自动刷新看板",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "test": "echo 'No tests configured'",
+    "cli": "node dist/cli.js"
+  },
+  "bin": {
+    "shift-handoff-screen": "./dist/cli.js"
+  },
+  "keywords": ["nurse", "shift", "handoff", "hospital"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/commander": "^2.12.0",
+    "@types/node": "^25.6.0",
+    "better-sqlite3": "^12.9.0",
+    "commander": "^14.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}

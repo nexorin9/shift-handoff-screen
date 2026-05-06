@@ -1,0 +1,9 @@
+{
+  "host": "localhost",
+  "port": 3000,
+  "shiftType": "day",
+  "department": "内科",
+  "refreshInterval": 60000,
+  "ttsEnabled": true,
+  "mockMode": true
+}
